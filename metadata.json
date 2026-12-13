@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix OpenWorld 3D Engine",
+  "description": "Модульное ядро 3D-движка на React и Three.js для открытого мира с тестовой площадкой, свободной камерой и HUD производительности.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

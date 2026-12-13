@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Sunset Bay 3D">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#13192b"/>
+      <stop offset="55%" stop-color="#221933"/>
+      <stop offset="100%" stop-color="#090d14"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd166"/>
+      <stop offset="55%" stop-color="#ff8a42"/>
+      <stop offset="100%" stop-color="#ff4e50"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="242" r="136" fill="url(#sun)"/>
+  <rect x="96" y="258" width="320" height="12" fill="#181529" opacity="0.45"/>
+  <rect x="112" y="286" width="288" height="14" fill="#131224" opacity="0.65"/>
+  <rect x="132" y="316" width="248" height="16" fill="#0d0f1c" opacity="0.85"/>
+  <path d="M76 356 L112 356 L112 292 L144 292 L144 356 L160 356 L160 250 L204 250 L204 356 L220 356 L220 220 L264 220 L264 356 L284 356 L284 268 L328 268 L328 356 L346 356 L346 306 L386 306 L386 356 L436 356 L436 420 L76 420 Z" fill="#090d14"/>
+  <path d="M126 396 C188 378 324 378 386 396" fill="none" stroke="#ff944d" stroke-width="10" stroke-linecap="round" opacity="0.9"/>
+</svg>
